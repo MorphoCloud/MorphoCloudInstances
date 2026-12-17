@@ -1,7 +1,9 @@
 <p align="center" >  <img src="https://raw.githubusercontent.com/MorphoCloud/MorphoCloudInstances/main/MC_Logo.png" alt="SlicerMorph on the cloud" width="300"></p>
 
-> [!IMPORTANT]
-> This repository is archived and no longer accepts requests. MorphoCloud is now available at **[portal.morphocloud.org](https://portal.morphocloud.org)**; new members can sign up at [join.morphocloud.org](https://join.morphocloud.org).
+> [!IMPORTANT] This repository is archived and no longer accepts requests.
+> MorphoCloud is now available at
+> **[portal.morphocloud.org](https://portal.morphocloud.org)**; new members can
+> sign up at [join.morphocloud.org](https://join.morphocloud.org).
 
 # MorphoCloud On-Demand Instances: Run 3D Slicer and SlicerMorph inside a web browser.
 
@@ -19,42 +21,58 @@ In a nutshell, you:
 3. You have a github account;
 4. You have an ORCID with a public profile.
 
-**NOTE:** MorphoCloud and JetStream2 are designed for open science and public data; it is NOT compliant with high-security federal privacy regulations such as HIPAA or FERPA. Consequently, users are strictly prohibited from uploading, processing, or storing any data containing Personally Identifiable Information or Protected Health Information. [See the detailed acceptable use policies here](https://docs.jetstream-cloud.org/general/policies/#acceptable-use-of-jetstream2)
+**NOTE:** MorphoCloud and JetStream2 are designed for open science and public
+data; it is NOT compliant with high-security federal privacy regulations such as
+HIPAA or FERPA. Consequently, users are strictly prohibited from uploading,
+processing, or storing any data containing Personally Identifiable Information
+or Protected Health Information.
+[See the detailed acceptable use policies here](https://docs.jetstream-cloud.org/general/policies/#acceptable-use-of-jetstream2)
 
 ## Available Instance Types
 
-| Flavor | RAM    | Cores | GPU         | Storage | Use Cases |
-| ------ | ------ | ----- | ----------- | ------- | --------- | 
-| g3.l\* | 60GB   | 16    | A100 (20GB) | 100GB   | General purpose morphology and morphometrics |
-| g4.xl  | 125GB  | 32    | L40S        | 100GB   | Photogrammetry, NNInteractive, AI applications |
+| Flavor | RAM    | Cores | GPU         | Storage | Use Cases                                                                                 |
+| ------ | ------ | ----- | ----------- | ------- | ----------------------------------------------------------------------------------------- |
+| g3.l\* | 60GB   | 16    | A100 (20GB) | 100GB   | General purpose morphology and morphometrics                                              |
+| g4.xl  | 125GB  | 32    | L40S        | 100GB   | Photogrammetry, NNInteractive, AI applications                                            |
 | m3.x   | 250GB  | 64    | None        | 100GB   | Computationally intense tasks that don't require GPU; eg., Image registration with ANTsPy |
-| r3.l   | 500GB  | 64    | None        | 100GB   | Image registration with larger dataset |
-| r3.xl  | 1000GB | 128   | None        | 100GB   | Image registration with larger dataset |
+| r3.l   | 500GB  | 64    | None        | 100GB   | Image registration with larger dataset                                                    |
+| r3.xl  | 1000GB | 128   | None        | 100GB   | Image registration with larger dataset                                                    |
 
-\*`g3.l` is the default instance and is usually more available than other instance flavors.<br>
+\*`g3.l` is the default instance and is usually more available than other
+instance flavors.<br>
 
 [Click to see the approximate (delayed 5 minutes) count of available resources on JS2](https://grafana.jetstream-cloud.org/public-dashboards/b39f9f91452949389a4d333c3f451eac)
 
 ## Installed Software
-| Software/Tool | Description |
-|--------------|-------------|
-| 3D Slicer | v5.10 |
-| [SlicerMorph](https://github.com/SlicerMorph/SlicerMorph) | ImageStacks, GPA, ALPACA, and other tools |
-| [DeCA](https://github.com/SlicerMorph/SlicerDenseCorrespondenceAnalysis) | Morphometrics via dense correspondence analysis |
-| [Photogrammetry](https://github.com/SlicerMorph/SlicerPhotogrammetry) | Generate textured 3D models from photographs |
-| [MorphoDepot](https://github.com/MorphoCloud/SlicerMorphoDepot) | Collaborative segmentation and data sharing |
-| [MEMOs](https://github.com/SlicerMorph/SlicerMEMOS) | AI based organ segmentation for E15 mouse embryos |
-| [NNInteractive](https://github.com/coendevente/SlicerNNInteractive) | AI assisted interactive segmentation |
-| PyTorch | GPU accelerated tensor library for AI tools |
-| R/Rstudio | Provided by JetStream2 |
-| Python3 | Provided by JetStream2 |
+
+| Software/Tool                                                            | Description                                       |
+| ------------------------------------------------------------------------ | ------------------------------------------------- |
+| 3D Slicer                                                                | v5.10                                             |
+| [SlicerMorph](https://github.com/SlicerMorph/SlicerMorph)                | ImageStacks, GPA, ALPACA, and other tools         |
+| [DeCA](https://github.com/SlicerMorph/SlicerDenseCorrespondenceAnalysis) | Morphometrics via dense correspondence analysis   |
+| [Photogrammetry](https://github.com/SlicerMorph/SlicerPhotogrammetry)    | Generate textured 3D models from photographs      |
+| [MorphoDepot](https://github.com/MorphoCloud/SlicerMorphoDepot)          | Collaborative segmentation and data sharing       |
+| [MEMOs](https://github.com/SlicerMorph/SlicerMEMOS)                      | AI based organ segmentation for E15 mouse embryos |
+| [NNInteractive](https://github.com/coendevente/SlicerNNInteractive)      | AI assisted interactive segmentation              |
+| PyTorch                                                                  | GPU accelerated tensor library for AI tools       |
+| R/Rstudio                                                                | Provided by JetStream2                            |
+| Python3                                                                  | Provided by JetStream2                            |
+
 ## Ready to give a try?
 
-* **Individual users:** Go to https://github.com/MorphoCloud/MorphoCloudInstances/issues/new?template=instance-request.yml, fill in the necessary information and choose your instance flavor. Your request will be approved within 24h (often faster). Then, you can create and start using your instance. 
+- **Individual users:** Go to
+  https://github.com/MorphoCloud/MorphoCloudInstances/issues/new?template=instance-request.yml,
+  fill in the necessary information and choose your instance flavor. Your
+  request will be approved within 24h (often faster). Then, you can create and
+  start using your instance.
 
-* **Workshop or Short-Course organizers:** If you are planning an event (5 days or less) in which participants would need access to MorphoCloud throughout the 
-event, you can fill in the [Workshop Request](https://github.com/MorphoCloud/MorphoCloudInstances/issues/new?template=workshop-request.yml). Please do that at least 2 weeks prior to your planned event. We will get back to you with the necessary instructions on how to setup your environment. 
- 
+- **Workshop or Short-Course organizers:** If you are planning an event (5 days
+  or less) in which participants would need access to MorphoCloud throughout the
+  event, you can fill in the
+  [Workshop Request](https://github.com/MorphoCloud/MorphoCloudInstances/issues/new?template=workshop-request.yml).
+  Please do that at least 2 weeks prior to your planned event. We will get back
+  to you with the necessary instructions on how to setup your environment.
+
 ## MorphoCloud Commands
 
 Once your request is approved you can use these commands to manage your
@@ -134,13 +152,22 @@ then retry connecting from GUI.
   is running, it should be listed). If there is any error, please copy and paste
   the full screenshot and notify us. Sometimes rebooting the system from the
   command line via the command `sudo reboot`, helps clear the issue.
-- **I checked, but 3D rendering performance of Slicer still very slow, application window is unresponsive:** Try to stop volume rendering (turn it off). See if any dimension of the your volume is equal to or greater than 4096 voxels. If so, use CropVolume module in Slicer to downsample those dimensions to 4095 or less. Note that this appears to be a specific problem with the drivers provided on the MorphoCloud host (JetStream2), and does not happen in other systems.
+- **I checked, but 3D rendering performance of Slicer still very slow,
+  application window is unresponsive:** Try to stop volume rendering (turn it
+  off). See if any dimension of the your volume is equal to or greater than 4096
+  voxels. If so, use CropVolume module in Slicer to downsample those dimensions
+  to 4095 or less. Note that this appears to be a specific problem with the
+  drivers provided on the MorphoCloud host (JetStream2), and does not happen in
+  other systems.
 
 ## Citation
-If you use MorphoCloud on your teaching and research, please cite this publication:
 
-Maga AM, Fillion-Robin J-C (2026) MorphoCloud: Democratizing Access to High-Performance Computing for Morphological Data Analysis. https://doi.org/10.12688/f1000research.176328.1
+If you use MorphoCloud on your teaching and research, please cite this
+publication:
 
+Maga AM, Fillion-Robin J-C (2026) MorphoCloud: Democratizing Access to
+High-Performance Computing for Morphological Data Analysis.
+https://doi.org/10.12688/f1000research.176328.1
 
 ## Funding & Acknowledgement
 

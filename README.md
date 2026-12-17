@@ -1,5 +1,8 @@
 <p align="center" >  <img src="https://raw.githubusercontent.com/MorphoCloud/MorphoCloudInstances/main/MC_Logo.png" alt="SlicerMorph on the cloud" width="300"></p>
 
+> [!IMPORTANT]
+> This repository is archived and no longer accepts requests. MorphoCloud is now available at **[portal.morphocloud.org](https://portal.morphocloud.org)**; new members can sign up at [join.morphocloud.org](https://join.morphocloud.org).
+
 # MorphoCloud On-Demand Instances: Run 3D Slicer and SlicerMorph inside a web browser.
 
 Powerful virtual machines (compute instances) that provide interactive remote
